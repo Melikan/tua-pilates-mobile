@@ -245,6 +245,6 @@ This project is proprietary software developed for **Tua Pilates Studio**. All r
 
 <div align="center">
 
-**Made with 💪 and ☕ for the Tua Pilates community**
+** 2025 MMA Studio. Built for Tua Pilates.**
 
 </div>
