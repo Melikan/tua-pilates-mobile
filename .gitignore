@@ -1,0 +1,154 @@
+# =============================================================================
+# Tua Pilates Studio — Flutter / Dart
+# =============================================================================
+
+# --- Dart & Flutter ----------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.metadata
+pubspec_overrides.yaml
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Test & coverage
+/coverage/
+test/.test_coverage.dart
+lcov.info
+*.lcov
+
+# --- Android -----------------------------------------------------------------
+**/android/**/gradle-wrapper.jar
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/.cxx/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Signing & keystores — never commit
+**/android/key.properties
+**/*.keystore
+**/*.jks
+
+# --- iOS ---------------------------------------------------------------------
+**/ios/**/dgph
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/**/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# --- macOS -------------------------------------------------------------------
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# --- Linux -------------------------------------------------------------------
+**/linux/flutter/ephemeral/
+
+# --- Windows -----------------------------------------------------------------
+**/windows/flutter/ephemeral/
+
+# --- Firebase & secrets (API keys, credentials) ------------------------------
+lib/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist
+firebase_app_id_file.json
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+database-debug.log
+pubsub-debug.log
+functions-debug.log
+
+# Environment variables & local config
+.env
+.env.*
+!.env.example
+*.env.local
+secrets.json
+credentials.json
+service-account*.json
+
+# --- IDE & editors -----------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.cursor/
+*.code-workspace
+
+# --- Logs --------------------------------------------------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- OS & misc ---------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# --- Compiled / generated ----------------------------------------------------
+*.class
+*.pyc
+*.pyo
+*.dll
+*.exe
+*.o
+*.so
+*.dylib
